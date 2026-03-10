@@ -1,0 +1,59 @@
+{
+  "name": "belay",
+  "version": "1.0.0",
+  "packageManager": "bun@1.3.4",
+  "description": "Deterministic coding-agent harness with a Bun-first belay CLI and shared SDK runtime.",
+  "main": "./dist/index.js",
+  "scripts": {
+    "test": "vitest run",
+    "build": "rm -rf dist && tsc -p tsconfig.json",
+    "dev": "bun --watch src/cli.ts",
+    "dev:node": "tsx src/cli.ts",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "belay",
+    "cli",
+    "agents",
+    "bun",
+    "typescript",
+    "sdk",
+    "vercel-ai-sdk"
+  ],
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mhingston/belay.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mhingston/belay/issues"
+  },
+  "homepage": "https://github.com/mhingston/belay#readme",
+  "type": "module",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "belay": "./dist/cli.js"
+  },
+  "dependencies": {
+    "ai": "^6.0.116",
+    "ai-sdk-provider-github": "^0.2.1",
+    "js-yaml": "^4.1.1",
+    "minimatch": "^10.2.4",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^25.3.5",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "bun": ">=1.3.4"
+  }
+}

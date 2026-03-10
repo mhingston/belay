@@ -1,0 +1,1 @@
+export const BELAY_CORE_VERSION = "1.0.0"
